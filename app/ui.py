@@ -6,7 +6,7 @@ BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:8000")
 
 st.set_page_config(page_title="LangKit Ticket AI", page_icon="🤖")
 
-st.title("🎫 AI Ticket System")
+st.title("🎫 LangKit: AI Ticket System")
 st.markdown("Envía tu consulta y deja que la IA se encargue del resto.")
 
 # Formulario de entrada
