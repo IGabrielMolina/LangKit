@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+langgraph
+python-dotenv
+litellm
+langchain-litellm
+langchain-core
+streamlit
+requests
+sqlalchemy

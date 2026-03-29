@@ -1,0 +1,23 @@
+---
+config:
+  look: neo
+  theme: redux-dark-color
+---
+sequenceDiagram
+    actor U as User
+    participant API as FastAPI (Main)
+    participant IA as Agent (Logic)
+    participant DB as SQLite (Data)
+
+    U->>API: API Call w/JSON
+    Note over API: Pydantic scheme validation
+    API->>DB: User Ticket Logging
+    API->>IA: LangGraph Flow inint
+    IA->>DB: Context recovery from DB
+    DB-->>IA: Response used update to graph state 
+    IA->>IA: LangGraph flow (Uses LiteLLM)
+    Note over IA: Pydantic scheme validation
+    IA->DB: Final response logging, ms, user, id...
+    IA->>API: Final validated response
+    API->>U: 200 Successful to User
+    

@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: .
+    network_mode: "host"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+  frontend:
+    build: .
+    network_mode: "host"
+    environment:
+      - BACKEND_URL=http://localhost:8000
+    command: streamlit run app/ui.py --server.port 8501 --server.address 0.0.0.0
+
+  adminer:
+    image: adminer
+    ports:
+      - "8089:8080"
+    volumes:
+      - .:/data
