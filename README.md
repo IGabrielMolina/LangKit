@@ -1,12 +1,13 @@
  [Leer en Español 🇪🇸](README.es.md)
 
-# 🎫 AI Ticket Intelligence: Autonomous Agent with LangGraph
+# LangKit: AI Ticket Intelligence
+## Autonomous Agent powered by LangGraph
 
 A professional support ticket classification and response system designed for local execution with **zero infrastructure costs** and maximum data privacy.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 - **Robust Orchestration:** Powered by **LangGraph** to manage logic flows through Directed Acyclic Graphs (DAG), ensuring consistent states and feedback loops.
 - **Local Inference:** Seamless integration with **Ollama** to run local LLMs without relying on paid APIs or cloud services.
@@ -14,7 +15,7 @@ A professional support ticket classification and response system designed for lo
 - **Preventive Persistence (Write-Ahead Pattern):** Initial saving system to ensure traceability for every ticket, even in the event of critical inference failures.
 - **Portable Deployment:** Optimized **Docker Compose** configuration using `network: host` mode for native GPU access without extra UFW exceptions or complex setup steps.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 | :--- | :--- |
@@ -64,14 +65,14 @@ sequenceDiagram
     API-->>U: 200 Success (Full Data)
 ```
 
-## 🧠 Design Decisions: Why Qwen2.5-Coder 14B?
+## Design Decisions: Why Qwen2.5-Coder 14B?
 
 I selected the **Qwen2.5-Coder 14B** model based on performance benchmarks and operational efficiency:
 1. **Logic Specialization:** Its code-focused training makes it superior in generating structured JSON and understanding complex technical instructions.
 2. **Hardware Efficiency:** Requiring ~9GB of VRAM (4-bit quantization), it allows fluid execution on standard desktop GPUs, efficiently meeting the **zero-cost** goal.
 3. **Privacy:** By processing everything on the local host, sensitive ticket data never leaves the client's infrastructure.
 
-## ⚙️ Installation and Usage
+## Installation and Usage
 
 ### Prerequisites
 - Docker and Docker Compose (Linux with NVIDIA support recommended).
