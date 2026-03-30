@@ -1,6 +1,7 @@
 [Read in English 🇺🇸](README.md)
 
-# AI Ticket Intelligence: Agente Autónomo con LangGraph
+# LangKit: AI Ticket Intelligence: 
+## Agente Autónomo con LangGraph
 
 Sistema profesional de clasificación y respuesta de tickets de soporte técnico, diseñado para ejecutarse de forma local con **costo cero de infraestructura** y máxima privacidad de datos.
 
